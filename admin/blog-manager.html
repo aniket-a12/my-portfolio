@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+
+
+<meta charset="UTF-8">
+
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+
+<title>
+
+Blog Manager | AniketSec Admin
+
+</title>
+
+
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+
+</head>
+
+
+
+<body onload="checkAdmin(); loadBlogs()">
+
+
+
+
+
+<!-- SIDEBAR -->
+
+
+<div class="sidebar">
+
+
+<h2>
+
+AniketSec
+
+</h2>
+
+
+<p>
+
+Admin Panel
+
+</p>
+
+
+<a href="dashboard.html">
+
+Dashboard
+
+</a>
+
+
+
+<a href="blog-manager.html">
+
+Blog Manager
+
+</a>
+
+<a href="report-manager.html">
+    
+Reports
+
+</a>
+
+
+
+
+
+<a href="upload.html">
+
+Upload
+
+</a>
+
+<a href="writeup-manager.html">
+    
+    Writeups
+
+</a>
+
+<a href="../index.html">
+
+View Website
+
+</a>
+
+
+
+
+<button onclick="logout()">
+
+Logout
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- MAIN -->
+
+
+<div class="main">
+
+
+
+<h1>
+
+Blog Manager
+
+</h1>
+
+
+
+
+
+
+
+<div class="upload-box">
+
+
+
+<h2>
+
+Create New Blog
+
+</h2>
+
+
+
+
+<input 
+id="blogTitle"
+type="text"
+placeholder="Blog Title">
+
+
+
+
+
+<textarea
+
+id="blogContent"
+
+placeholder="Blog Description">
+
+</textarea>
+
+
+
+
+
+
+<input
+
+id="blogCategory"
+
+type="text"
+
+placeholder="Category">
+
+<label>Featured Image</label>
+
+<input
+type="file"
+id="blogImage"
+accept="image/*">
+
+
+
+
+
+<button onclick="addBlog()">
+
+Publish Blog
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<h1>
+
+Published Blogs
+
+</h1>
+
+
+
+
+
+<div id="blogList"
+class="blog-list">
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="../assets/js/admin.js"></script>
+
+
+<script src="../assets/js/blog-manager.js"></script>
+
+
+
+</body>
+
+
+</html>

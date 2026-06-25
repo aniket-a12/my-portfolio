@@ -1,0 +1,823 @@
+/* ======================================
+   ADMIN LOGIN CSS
+====================================== */
+
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+
+
+
+body{
+
+
+    min-height:100vh;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    background:#050505;
+
+
+    color:#fff;
+
+
+    font-family:
+    'Inter',
+    sans-serif;
+
+
+}
+
+
+
+
+
+
+
+/* LOGIN BOX */
+
+
+.login-box{
+
+
+    width:380px;
+
+
+    padding:40px;
+
+
+    background:#0d0d0d;
+
+
+    border:1px solid #222;
+
+
+    border-radius:20px;
+
+
+    text-align:center;
+
+
+    box-shadow:
+
+
+    0 0 40px rgba(0,255,153,0.15);
+
+
+}
+
+
+
+
+
+
+
+.login-box h1{
+
+
+    font-size:35px;
+
+
+    color:#00ff99;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+
+.login-box p{
+
+
+    color:#888;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+
+
+
+/* FORM */
+
+
+.login-box form{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:20px;
+
+
+}
+
+
+
+
+
+.login-box input{
+
+
+    padding:15px;
+
+
+    background:#050505;
+
+
+    border:1px solid #333;
+
+
+    border-radius:10px;
+
+
+    color:#fff;
+
+
+    outline:none;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+
+
+.login-box input:focus{
+
+
+    border-color:#00ff99;
+
+
+    box-shadow:
+
+
+    0 0 15px rgba(0,255,153,0.2);
+
+
+}
+
+
+
+
+
+
+
+
+/* BUTTON */
+
+
+.login-box button{
+
+
+    padding:14px;
+
+
+    border:none;
+
+
+    border-radius:25px;
+
+
+    background:#00ff99;
+
+
+    color:#000;
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+.login-box button:hover{
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:
+
+
+    0 0 25px rgba(0,255,153,0.5);
+
+
+}
+
+
+
+
+
+
+
+#message{
+
+
+    margin-top:20px;
+
+
+    color:#ff4444;
+
+
+}
+
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:500px){
+
+
+.login-box{
+
+
+    width:90%;
+
+
+    padding:30px;
+
+
+}
+
+
+}
+
+
+/* ======================================
+   ADMIN DASHBOARD
+====================================== */
+
+
+
+body{
+
+    display:flex;
+
+    background:#050505;
+
+}
+
+
+
+
+
+/* SIDEBAR */
+
+
+.sidebar{
+
+    width:220px;
+
+    height:100vh;
+
+    background:#0d0d0d;
+
+    border-right:1px solid #222;
+
+    padding:20px;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+}
+
+
+
+
+
+.sidebar h2{
+
+    color:#00ff99;
+
+    margin-bottom:5px;
+
+    font-size:22px;
+
+}
+
+
+
+
+
+.sidebar p{
+
+    color:#888;
+
+    margin-bottom:30px;
+
+    font-size:14px;
+
+}
+
+
+
+
+
+.sidebar a{
+
+    display:block;
+
+    color:#bbb;
+
+    padding:10px;
+
+    margin-bottom:10px;
+
+    text-decoration:none;
+
+    border-radius:8px;
+
+    transition:.3s;
+
+}
+
+
+
+
+
+.sidebar a:hover{
+
+    background:#00ff99;
+
+    color:#000;
+
+}
+
+
+
+
+
+.sidebar button{
+
+    margin-top:20px;
+
+    width:100%;
+
+    padding:10px;
+
+    background:#ff4444;
+
+    border:none;
+
+    color:#fff;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+}
+
+
+
+
+
+
+
+/* MAIN */
+
+
+.main{
+
+    margin-left:240px;
+
+    padding:30px;
+
+    width:100%;
+
+}
+
+
+
+
+
+.main h1{
+
+    color:#fff;
+
+    margin-bottom:20px;
+
+    font-size:30px;
+
+}
+
+
+
+
+
+
+
+/* DASH CARDS */
+
+
+.cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+    gap:20px;
+
+}
+
+
+
+
+
+.dash-card{
+
+    background:#0d0d0d;
+
+    border:1px solid #222;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 0 20px rgba(0,255,153,0.08);
+
+    transition:.3s;
+
+}
+
+
+
+
+
+.dash-card h2{
+
+    color:#00ff99;
+
+    font-size:30px;
+
+}
+
+
+
+
+
+.dash-card p{
+
+    color:#aaa;
+
+}
+
+
+
+
+
+.dash-card:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 25px rgba(0,255,153,0.2);
+
+}
+
+
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:900px){
+
+
+.sidebar{
+
+    width:100%;
+
+    height:auto;
+
+    position:relative;
+
+}
+
+
+.main{
+
+    margin-left:0;
+
+}
+
+
+}
+/* ======================================
+   ADMIN UPLOAD PAGE
+====================================== */
+
+
+
+.upload-box{
+
+
+    max-width:700px;
+
+
+    background:#0d0d0d;
+
+
+    border:1px solid #222;
+
+
+    border-radius:20px;
+
+
+    padding:35px;
+
+
+    box-shadow:
+
+
+    0 0 30px rgba(0,255,153,0.08);
+
+
+}
+
+
+
+
+
+
+
+.upload-box form{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:15px;
+
+
+}
+
+
+
+
+
+
+
+.upload-box label{
+
+
+    color:#00ff99;
+
+
+    font-size:14px;
+
+
+    margin-top:10px;
+
+
+}
+
+
+
+
+
+
+
+.upload-box input,
+
+
+.upload-box select,
+
+
+.upload-box textarea{
+
+
+    width:100%;
+
+
+    padding:14px;
+
+
+    background:#050505;
+
+
+    border:1px solid #333;
+
+
+    border-radius:10px;
+
+
+    color:#fff;
+
+
+    outline:none;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+
+
+
+
+.upload-box textarea{
+
+
+    height:140px;
+
+
+    resize:none;
+
+
+}
+
+
+
+
+
+
+
+.upload-box input:focus,
+
+
+.upload-box select:focus,
+
+
+.upload-box textarea:focus{
+
+
+    border-color:#00ff99;
+
+
+    box-shadow:
+
+
+    0 0 15px rgba(0,255,153,0.15);
+
+
+}
+
+
+
+
+
+
+
+/* FILE INPUT */
+
+
+.upload-box input[type="file"]{
+
+
+    padding:12px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+/* UPLOAD BUTTON */
+
+
+.upload-box button{
+
+
+    margin-top:20px;
+
+
+    padding:14px;
+
+
+    border:none;
+
+
+    border-radius:25px;
+
+
+    background:#00ff99;
+
+
+    color:#000;
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+
+
+.upload-box button:hover{
+
+
+    transform:translateY(-3px);
+
+
+    box-shadow:
+
+
+    0 0 25px rgba(0,255,153,0.4);
+
+
+}
+
+
+
+
+
+
+
+
+/* MOBILE */
+
+
+@media(max-width:900px){
+
+
+
+.upload-box{
+
+
+    width:100%;
+
+
+    padding:25px;
+
+
+}
+
+
+
+}

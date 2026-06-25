@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Writeup Manager</title>
+
+<link rel="stylesheet" href="../assets/css/admin.css">
+
+</head>
+
+<body onload="checkAdmin();loadWriteups()">
+
+<div class="sidebar">
+
+<h2>AniketSec</h2>
+
+<a href="dashboard.html">Dashboard</a>
+
+<a href="blog-manage.html">Blogs</a>
+
+<a href="report-manager.html">Reports</a>
+
+<a href="upload.html">Upload Content</a>
+
+<a href="writeup-manager.html">Writeups</a>
+
+<a href="../index.html">View Website</a>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+<div class="main">
+
+<h1>Writeup Manager</h1>
+
+<div class="upload-box">
+
+<input
+type="text"
+id="writeupTitle"
+placeholder="Writeup Title">
+
+<input
+type="text"
+id="writeupPlatform"
+placeholder="HTB / THM / PortSwigger">
+
+<select id="writeupDifficulty">
+
+<option>Easy</option>
+<option>Medium</option>
+<option>Hard</option>
+<option>Insane</option>
+
+</select>
+
+<textarea
+id="writeupContent"
+placeholder="Writeup Summary">
+</textarea>
+
+<button onclick="addWriteup()">
+
+Publish Writeup
+
+</button>
+
+</div>
+
+<br>
+
+<div id="writeupList"></div>
+
+</div>
+
+<script src="../assets/js/admin.js"></script>
+<script src="../assets/js/writeup-manager.js"></script>
+
+</body>
+</html>

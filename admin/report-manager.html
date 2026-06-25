@@ -1,0 +1,177 @@
+ <!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+
+Report Manager | AniketSec
+
+</title>
+
+<link rel="stylesheet"
+href="../assets/css/admin.css">
+
+</head>
+
+<body onload="checkAdmin();loadReports()">
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+<h2>
+
+AniketSec
+
+</h2>
+
+<p>
+
+Admin Panel
+
+</p>
+
+<a href="dashboard.html">
+
+Dashboard
+
+</a>
+
+<a href="blog-manage.html">
+
+Blogs
+
+</a>
+
+<a href="writeup-manager.html">
+
+Writeups
+
+</a>
+
+<a href="report-manager.html">
+
+Reports
+
+</a>
+
+<button onclick="logout()">
+
+Logout
+
+</button>
+
+</div>
+
+<!-- MAIN -->
+
+<div class="main">
+
+<h1>
+
+Report Manager
+
+</h1>
+
+<div class="upload-box">
+
+<h2>
+
+Add New Report
+
+</h2>
+
+<input
+type="text"
+id="reportTitle"
+placeholder="Report Title">
+
+<input
+type="text"
+id="reportType"
+placeholder="Web Pentest / API Pentest">
+
+<select id="reportSeverity">
+
+<option value="Low">
+
+Low
+
+</option>
+
+<option value="Medium">
+
+Medium
+
+</option>
+
+<option value="High">
+
+High
+
+</option>
+
+<option value="Critical">
+
+Critical
+
+</option>
+
+</select>
+
+<textarea
+id="reportDescription"
+placeholder="Report Description">
+</textarea>
+
+<label>
+
+Upload PDF Report
+
+</label>
+
+<input
+type="file"
+id="reportPDF"
+accept=".pdf">
+
+<button
+onclick="addReport()">
+
+Publish Report
+
+</button>
+
+</div>
+
+<br>
+
+<h2>
+
+Published Reports
+
+</h2>
+
+<div
+id="reportList"
+class="grid">
+
+</div>
+
+
+</div>
+
+<script src="../assets/js/admin.js"></script>
+
+<script src="../assets/js/report-manager.js"></script>
+
+</body>
+
+</html>
